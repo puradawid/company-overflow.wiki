@@ -10,3 +10,7 @@ This attitude will allow to:
 * answer even trivial questions for our temmates
 * build better knowledge base - StackOverflow
 * throw out asking privately - used only for fully transparent companies
+
+## Contribute!
+
+Help us, for now we are just accepting pull requests if they are correct, email me if you want to contribute something more than some lines of code. Enjoy!
