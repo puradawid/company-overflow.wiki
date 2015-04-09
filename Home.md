@@ -11,6 +11,9 @@ This attitude will allow to:
 * build better knowledge base - StackOverflow
 * throw out asking privately - used only for fully transparent companies
 
+## Travis ![Travis status](https://travis-ci.org/puradawid/company-overflow.svg?branch=master)
+We are using travis as CI for this project.
+
 ## Contribute!
 
 Help us, for now we are just accepting pull requests if they are correct, email me if you want to contribute something more than some lines of code. Enjoy!
